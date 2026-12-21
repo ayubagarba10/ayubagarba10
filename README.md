@@ -18,7 +18,7 @@
 
 | Project | Description | Stack | |
 |---------|-------------|-------|--|
-| [BoldFolio](https://github.com/ayubagarba10/boldfolio) | AI-powered resume builder & career coaching platform | Next.js · AI · Supabase | 🔒 Private |
+| [BoldFolio](https://github.com/ayubagarba10/boldfolio) | AI-powered resume builder & career coaching platform | Next.js · AI · Supabase | [Live ↗](https://boldfolio.vercel.app) |
 | [Smart Schedule](https://github.com/ayubagarba10/smart-schedule) | Employee scheduling app with real-time sync | Next.js · TypeScript · Supabase | [Live ↗](https://smart-schedule-zeta.vercel.app) |
 | [AG Portfolio](https://github.com/ayubagarba10/ag-portfolio) | Personal developer portfolio | Next.js · TypeScript · Framer Motion | [Live ↗](https://ag-portfolio-beta.vercel.app) |
 | [Waypoint](https://github.com/ayubagarba10/waypoint) | AI-powered guided learning app | Next.js · AI · Supabase | [Live ↗](https://waypoint-deploy-nine.vercel.app) |
